@@ -16,9 +16,6 @@ Example use-cases:
 
 ## How to use this
 
-### Resources:
-
-You can find basic examples in the [unit tests](https://github.com/oqton/blenderless/tree/master/tests/test_data).
 
 ### Python module
 
